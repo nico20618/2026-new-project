@@ -1,0 +1,20 @@
+h1{
+    color: blue;
+    font-size: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul{
+    color: #16a83f;
+    font-size: 20;
+}
+p{
+    color: pink;
+}
+a{
+    color: #16a83f;
+}
+a:hover{
+    color: red;
+    border:1px solid red ;
+    font-size: 24px;
+}
